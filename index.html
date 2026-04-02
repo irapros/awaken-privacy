@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scripture Alarm — Privacy Policy</title>
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fdfaf5;
+        }
+        h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+        h2 { font-size: 1.2em; margin-top: 2em; color: #5a4a2a; }
+        .date { color: #888; font-size: 0.9em; }
+        ul { padding-left: 1.5em; }
+        li { margin-bottom: 0.5em; }
+        a { color: #8b6914; }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="date">Effective Date: March 28, 2026</p>
+
+<p><strong>Scripture Alarm</strong> ("the App") is developed by Samuel Jefferson Brooks Tyus ("we," "us," or "our"). We are committed to protecting your privacy. This policy explains what data the App collects, how it is used, and your rights.</p>
+
+<h2>1. Data We Collect</h2>
+
+<p><strong>Data stored on your device only (never sent to us):</strong></p>
+<ul>
+    <li>Alarm settings (times, repeat days, labels)</li>
+    <li>Selected Bible passages and translations</li>
+    <li>Voice preferences</li>
+    <li>Notification preferences</li>
+</ul>
+
+<p><strong>Data sent to our cloud proxy (for voice generation only):</strong></p>
+<ul>
+    <li>The text of the Bible passage you selected</li>
+    <li>Your chosen voice ID</li>
+    <li>An anonymous device identifier (a random UUID — not your Apple ID, phone number, or name)</li>
+</ul>
+
+<p><strong>Data sent to API.Bible (for Bible text retrieval):</strong></p>
+<ul>
+    <li>The book, chapter, and verse you navigate to</li>
+    <li>Search queries you enter</li>
+</ul>
+
+<h2>2. Data We Do NOT Collect</h2>
+<ul>
+    <li>Your name, email address, or phone number</li>
+    <li>Your location</li>
+    <li>Contacts, photos, or any other personal files</li>
+    <li>Analytics or usage tracking</li>
+    <li>Advertising identifiers</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+
+<p>The App uses the following third-party services:</p>
+
+<ul>
+    <li><strong>ElevenLabs</strong> (via our secure Cloud Run proxy) — converts Bible text to spoken audio. The ElevenLabs API key is stored securely on Google Cloud and never touches your device. <a href="https://elevenlabs.io/privacy" target="_blank">ElevenLabs Privacy Policy</a></li>
+    <li><strong>API.Bible</strong> (American Bible Society) — provides Bible text in multiple translations. <a href="https://scripture.api.bible/terms" target="_blank">API.Bible Terms of Use</a></li>
+    <li><strong>Apple StoreKit</strong> — processes in-app purchases. Purchases are handled entirely by Apple. <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></li>
+</ul>
+
+<h2>4. Data Retention</h2>
+
+<p>All alarm data is stored locally on your device using Apple's SwiftData framework. If you delete the App, all local data is permanently removed.</p>
+
+<p>Generated audio files are cached on your device for offline playback and are deleted when the associated alarm is removed or the App is uninstalled.</p>
+
+<p>Our cloud proxy does not store any audio files or request data after the response is delivered.</p>
+
+<h2>5. Children's Privacy</h2>
+
+<p>The App does not knowingly collect personal information from children under 13. The App is rated 4+ and contains no objectionable content.</p>
+
+<h2>6. Security</h2>
+
+<p>API credentials are stored in the iOS Keychain, Apple's encrypted credential storage. Communication with our cloud proxy uses HTTPS/TLS encryption. The ElevenLabs API key is stored in Google Cloud Secret Manager and never exposed to client devices.</p>
+
+<h2>7. Your Rights</h2>
+
+<p>Since we do not collect or store personal data on our servers, there is no personal data to request, modify, or delete. All your data lives on your device and is under your full control.</p>
+
+<h2>8. Changes to This Policy</h2>
+
+<p>We may update this policy from time to time. Changes will be reflected on this page with an updated effective date.</p>
+
+<h2>9. Contact</h2>
+
+<p>If you have questions about this privacy policy, contact us at:</p>
+<p><strong>Email:</strong> <a href="mailto:support@scripturealarm.app">support@scripturealarm.app</a></p>
+
+</body>
+</html>
